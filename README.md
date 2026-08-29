@@ -2,7 +2,7 @@
 
 # ATHAR JAVID
 
-### Web & Application Developer
+### Full-Stack Web Developer | UI/UX & Graphic Designer
 
 Building modern, responsive and high-performance digital experiences.
 
