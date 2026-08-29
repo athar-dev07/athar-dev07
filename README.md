@@ -133,40 +133,12 @@ I enjoy turning ideas into functional applications, solving real-world problems 
 
 
 
-**Technologies**
 
-`HTML` `CSS` `JavaScript`
 
-<br>
 
-<a href="https://github.com/athar-dev07/REPLACE-ECOMMERCE-REPO">
-View Repository →
-</a>
 
-</td>
 
-<td width="50%" valign="top">
 
-### AI Call Bot Integration
-
-Web-based voice AI integration designed for automated customer interaction and modern application workflows.
-
-**Technologies**
-
-`Node.js` `APIs` `JavaScript`
-
-<br>
-
-<a href="https://github.com/athar-dev07/REPLACE-AI-REPO">
-View Repository →
-</a>
-
-</td>
-
-</tr>
-</table>
-
----
 
 ## 📊 GitHub Analytics
 
