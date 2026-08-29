@@ -16,7 +16,7 @@ Building modern, responsive and high-performance digital experiences.
 
 ## 👋 Hi there!
 
-I'm **Athar Javid**, a Web & Application Developer focused on creating modern, responsive and user-centric digital experiences.
+I'm **Athar Javid**, aFull-Stack Web Developer  focused on creating modern, responsive and user-centric digital experiences.
 
 I work across frontend development, application development and interface design, combining clean code with thoughtful UI/UX to build polished products.
 
