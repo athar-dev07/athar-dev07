@@ -123,56 +123,15 @@ I enjoy turning ideas into functional applications, solving real-world problems 
 
 ---
 
-## 🚀 Featured Projects
 
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### Gamerz Valley Gym Website
-
-Modern gym website designed with responsive layouts, membership information, programs, gallery and contact experience.
-
-**Technologies**
-
-`Angular` `TypeScript` `Bootstrap` `CSS`
-
-<br>
-
-<a href="https://github.com/athar-dev07/REPLACE-GYM-REPO">
-View Repository →
 </a>
 
 </td>
 
-<td width="50%" valign="top">
 
-### Admin Dashboard
 
-Modern dashboard interface with structured data presentation, responsive components and application-style UI.
 
-**Technologies**
 
-`Angular` `TypeScript` `Bootstrap`
-
-<br>
-
-<a href="https://github.com/athar-dev07/REPLACE-DASHBOARD-REPO">
-View Repository →
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### E-Commerce UI
-
-Responsive e-commerce interface focused on clean product presentation, navigation and user experience.
 
 **Technologies**
 
